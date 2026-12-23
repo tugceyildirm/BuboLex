@@ -89,7 +89,6 @@ flowchart TB
     B --> H["Prisma ORM"]
     H --> I["PostgreSQL"]
 ```
-```
 
 ## 📊 Application Screenshots
 
