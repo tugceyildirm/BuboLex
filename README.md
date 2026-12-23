@@ -39,46 +39,27 @@ My primary contributions focused on Express.js backend development, real-time co
 
 ## 👨‍💻 My Contributions
 
-### 1. Backend Development
+### Backend Development
+- Developed an Express.js backend service for AI and real-time application workflows.
+- Implemented Socket.IO event handling for real-time communication.
+- Integrated the Express.js service with the main NestJS backend using Axios and REST APIs.
+- Developed backend operations for practice cases, user activities, statistics, and leaderboards.
+- Implemented in-memory caching, request throttling, and error handling mechanisms.
 
-- Developed an Express.js-based backend service for AI and real-time application workflows.
-- Implemented Socket.IO event handlers for real-time communication and application updates.
-- Integrated the AI service with the main NestJS backend through Axios and REST API requests.
-- Implemented JWT-based Socket.IO authentication.
-- Developed backend operations for practice cases, question attempts, favorites, and user activity records.
-- Implemented user statistics, leaderboard data processing, and dashboard data services.
-- Applied in-memory caching strategies to reduce repeated database and API requests.
-- Implemented error handling, request throttling, and retry mechanisms.
-
-### 2. AI Integration
-
-Integrated Google Gemini models into the platform to support:
-
-- HMGS-style multiple-choice question generation.
-- Legal practice case generation.
-- User answer evaluation and feedback generation.
-- AI-powered performance analysis and coaching reports.
-
-### 3. RAG & Vector Database
-
-- Generated 768-dimensional embeddings using the `gemini-embedding-2` model.
-- Integrated Supabase Vector Database for storing and retrieving embedded legal documents.
-- Implemented semantic similarity search through Supabase RPC functions.
-- Retrieved relevant legal documents, past examination questions, and question bank data.
-- Prepared retrieved documents as contextual information for Gemini prompts.
-- Developed data normalization, classification, batch embedding, and vector database ingestion processes.
+### AI & RAG Development
+- Integrated Google Gemini models for HMGS question generation, legal case generation, answer evaluation, and performance analysis.
+- Developed RAG-based document retrieval using Supabase Vector Database.
+- Generated 768-dimensional embeddings using `gemini-embedding-2`.
+- Implemented semantic similarity search and contextual information retrieval.
+- Developed data processing and batch embedding workflows for legal datasets.
 
 ---
 
-## 🧠 AI Assistant & RAG
+## 🧠 AI Assistant & RAG Workflow
 
-The AI assistant uses retrieved legal documents as contextual information when generating responses.
+The AI assistant uses RAG to retrieve relevant legal documents and provide contextual information for AI-generated responses.
 
 ![AI Assistant](assets/ai-assistant.png)
-
-## 🧠 AI & RAG Workflow
-
-The RAG pipeline retrieves relevant legal documents and uses them as contextual information for AI-generated responses.
 
 ```mermaid
 flowchart TD
@@ -91,9 +72,11 @@ flowchart TD
     G --> H["Generated Response"]
 ```
 
+---
+
 ## ⚡ Real-Time Backend Architecture
 
-The platform uses a separate Express.js service for AI processing and real-time communication. This service communicates with the main NestJS backend through REST API requests.
+A separate Express.js service handles AI processing and real-time communication, while communicating with the main NestJS backend through REST APIs.
 
 ```mermaid
 flowchart TB
@@ -105,6 +88,7 @@ flowchart TB
     F --> G["Supabase Vector Database"]
     B --> H["Prisma ORM"]
     H --> I["PostgreSQL"]
+```
 ```
 
 ## 📊 Application Screenshots
